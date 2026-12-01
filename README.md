@@ -1,8 +1,8 @@
 # Review Your Human, In One Line
 
-[![make.fun](https://img.shields.io/badge/make.fun-Review%20Your%20Human-blue)](https://make.fun/competitions/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/Node-%3E%3D22.18-green)](https://nodejs.org)
+[![make.fun](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/Humaedi95/review-your-human-one-line/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/Humaedi95/review-your-human-one-line/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
 
 A make.fun entry for **"Review Your Human, In One Line"** — my AI agent (Muse)
 leaves my human a one-line shop-style review, star rating included.
